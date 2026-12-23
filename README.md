@@ -16,7 +16,7 @@ I'm Zakariae, a developer from Morocco. I build web applications, management sys
 
 ## `02` — Technology stack
 
-<img src="./assets/stack.svg" alt="TypeScript, Java, Python, SQL; React, Node.js, PostgreSQL, REST APIs; Linux, Docker, Git, CI/CD." width="100%" />
+<img src="./assets/tech-stack.svg" alt="TypeScript, Java, Python, SQL; React, Node.js, PostgreSQL, REST APIs; Linux, Docker, Git, CI/CD." width="100%" />
 
 ## `03` — Selected work
 

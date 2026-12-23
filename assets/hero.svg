@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290" role="img" aria-labelledby="title desc">
+<title id="title">Zakariae — full-stack developer</title><desc id="desc">A black and crimson developer banner with geometric Z logo, terminal accents and red grid.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08090c"/><stop offset="1" stop-color="#1c0b11"/></linearGradient>
+  <linearGradient id="red" x2="1" y2="1"><stop stop-color="#ff374f"/><stop offset="1" stop-color="#9e1027"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".055"/></pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="998" height="288" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="290" fill="url(#bg)"/><rect width="1000" height="290" fill="url(#grid)"/>
+<path d="M654 0H1000V290H514Z" fill="#cf1430" opacity=".075"/>
+<path d="M730 0L590 290M744 0L604 290M980 0L840 290" stroke="#ef334b" stroke-opacity=".25"/>
+<path d="M0 0H190L166 5H0Z" fill="#ff3650"/><path d="M1000 290H810L830 285H1000Z" fill="#ff3650"/>
+<rect x="37" y="31" width="9" height="9" rx="2" fill="#ff364e"/>
+<g font-family="monospace" font-size="13" letter-spacing="2" fill="#f76b7b">
+<text x="55" y="40">ZAKAISHERE / DEVELOPER PROFILE</text><text x="37" y="267">BUILD • TEST • SHIP</text>
+</g>
+<text x="34" y="112" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="800" letter-spacing="-2" fill="#f5f5f7">ZAKARIAE<tspan fill="#ff364f">.</tspan></text>
+<text x="38" y="154" font-family="monospace" font-size="23" font-weight="700" fill="#ff5267">FULL-STACK DEVELOPER</text>
+<text x="38" y="188" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#d5cdd1">Web applications. Systems. Automation.</text>
+<rect x="38" y="209" width="286" height="31" rx="5" fill="#17131a" stroke="#4b1c28"/>
+<circle cx="55" cy="225" r="4" fill="#ff364e"/><text x="69" y="230" font-family="monospace" font-size="13" fill="#f7d2d7">AVAILABLE FOR PROJECTS</text>
+<g transform="translate(731 38)">
+<path d="M99 0L192 52L192 156L99 208L6 156V52Z" fill="#09090d" stroke="#792132" stroke-width="1.5"/>
+<path d="M99 15L179 60V148L99 193L19 148V60Z" fill="none" stroke="#ff3b53" stroke-opacity=".7" stroke-width="2"/>
+<path d="M54 66H151L143 82L88 141H149L140 154H41L48 138L105 79H46Z" fill="url(#red)"/>
+<path d="M0 53L26 31M166 178L198 154" stroke="#ff5468" stroke-width="3"/>
+<circle cx="99" cy="0" r="3.5" fill="#ff3d55"/><circle cx="99" cy="208" r="3.5" fill="#ff3d55"/>
+</g>
+</g>
+<rect x="1" y="1" width="998" height="288" rx="16" fill="none" stroke="#713041" stroke-width="2"/>
+</svg>

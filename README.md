@@ -6,6 +6,10 @@
 
 </div>
 
+## `00` — Daily activity
+
+<img src="./assets/contributions.svg" width="100%" alt="Last 12 months of GitHub contributions in a red heatmap, automatically refreshed daily." />
+
 ## `01` — About
 
 I'm Zakariae, a developer from Morocco. I build web applications, management systems and tools that simplify everyday business workflows.

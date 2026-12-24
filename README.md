@@ -2,7 +2,7 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Zakariae — Full-stack developer. Web applications, systems and automation." />
 
-[**PORTFOLIO ↗**](https://elhamadanizakariae.vercel.app) &nbsp; · &nbsp; [**ATLAS DEMO ↗**](https://atlas-snowy-kappa.vercel.app/)
+[![View portfolio](./assets/portfolio.svg)](https://elhamadanizakariae.vercel.app)
 
 </div>
 
@@ -26,7 +26,7 @@ I'm Zakariae, a developer from Morocco. I build web applications, management sys
 
 | Project | Focus | Explore |
 | :--- | :--- | :--- |
-| **Atlas Store** | Electronics storefront demo, cart, checkout and product management | [Live demo ↗](https://atlas-snowy-kappa.vercel.app/) |
+| **Atlas Store** | Electronics storefront demo, cart, checkout and product management | [Portfolio ↗](https://elhamadanizakariae.vercel.app) |
 | **Caftan Latifa** | Fashion storefront demo with a mobile-first shopping experience | [Live demo ↗](https://caftanlatifa.smartsystem.ma/) |
 | **Business systems** | Scheduling, financial workflows and management dashboards | [Portfolio ↗](https://elhamadanizakariae.vercel.app) |
 

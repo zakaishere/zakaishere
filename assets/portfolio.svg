@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="48" viewBox="0 0 250 48" role="img" aria-labelledby="title">
+<title id="title">Explore my portfolio</title>
+<rect x="1" y="1" width="248" height="46" rx="8" fill="#160d13" stroke="#d53b52" stroke-width="2"/>
+<path d="M18 15h16v15H18zM21 18l4 4-4 4M27 26h4" stroke="#ff5369" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="29" font-family="monospace" font-size="13" font-weight="bold" letter-spacing=".9" fill="#f8e8ec">VIEW PORTFOLIO</text>
+<path d="M218 18h12v12m-12 0 12-12" stroke="#ff5369" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
